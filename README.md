@@ -13,6 +13,11 @@ Minimal, tech house and deep house. Full DJ mixes and new Shorts every week on Y
 - [Lunar Dance](https://www.youtube.com/watch?v=78yGaSgAwok)
 - [X](https://www.youtube.com/watch?v=c84hbjYj3yc)
 
+### Spotify playlists
+- [Late-Night Minimal](https://open.spotify.com/playlist/3SnqlbzTsz7b2fiQ1g0PKC)
+- [Tech House Drive](https://open.spotify.com/playlist/3hQuGcLrNnNA54V0SStjMw)
+- [Deep House Focus](https://open.spotify.com/playlist/4Hs9usdN2ePXl5PnRGwrxw)
+
 ### Latest on YouTube
 <!-- LATEST:START -->
 - [Start the week loud. Press play](https://www.youtube.com/watch?v=61PJ8pKpYcQ) · 2026-12-21
