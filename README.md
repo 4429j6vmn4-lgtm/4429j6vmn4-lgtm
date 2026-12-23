@@ -20,12 +20,12 @@ Minimal, tech house and deep house. Full DJ mixes and new Shorts every week on Y
 
 ### Latest on YouTube
 <!-- LATEST:START -->
+- [Tuesday before Christmas. Wait for the drop](https://www.youtube.com/watch?v=7_ZCccPx2bo) · 2026-12-22
+- [Late night at home. Press play](https://www.youtube.com/watch?v=IXQt0idzit0) · 2026-12-21
+- [Me playing my own mix](https://www.youtube.com/watch?v=ZqJfUXVhUGw) · 2026-12-21
 - [Start the week loud. Press play](https://www.youtube.com/watch?v=61PJ8pKpYcQ) · 2026-12-21
 - [Sunday after-party. Stay with me](https://www.youtube.com/watch?v=Cpu3FiY3Qjk) · 2026-12-20
 - [Friday night tech house. Here we go](https://www.youtube.com/watch?v=Ly11J8pk8hY) · 2026-12-18
-- [Late-night minimal. Lights off](https://www.youtube.com/watch?v=C0ipc4oLgUI) · 2026-12-17
-- [The best part of my 1-hour mix](https://www.youtube.com/watch?v=TeRv3PVO7B4) · 2026-12-16
-- [Tuesday warm-up. Wait for the drop](https://www.youtube.com/watch?v=LFWLOmyUEsc) · 2026-12-15
 <!-- LATEST:END -->
 
 <sub>The list above updates itself daily from the YouTube feed.</sub>
