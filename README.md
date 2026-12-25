@@ -13,6 +13,9 @@ Minimal, tech house and deep house. Full DJ mixes and new Shorts every week on Y
 - [Lunar Dance](https://www.youtube.com/watch?v=78yGaSgAwok)
 - [X](https://www.youtube.com/watch?v=c84hbjYj3yc)
 
+### Browser games
+- [9 games, 10 euro each, first level free](https://ringovinc.com/games/)
+
 ### Spotify playlists
 - [Late-Night Minimal](https://open.spotify.com/playlist/3SnqlbzTsz7b2fiQ1g0PKC)
 - [Tech House Drive](https://open.spotify.com/playlist/3hQuGcLrNnNA54V0SStjMw)
