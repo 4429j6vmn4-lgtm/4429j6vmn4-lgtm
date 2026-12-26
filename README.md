@@ -23,12 +23,12 @@ Minimal, tech house and deep house. Full DJ mixes and new Shorts every week on Y
 
 ### Latest on YouTube
 <!-- LATEST:START -->
+- [Merry Christmas from Skopje. Tech house](https://www.youtube.com/watch?v=nMzO3aVdWOI) · 2026-12-25
+- [Best of 2026 | 21-Minute Tech House and Minimal Mix | Dino Ringov](https://www.youtube.com/watch?v=rI9jkrjBT8A) · 2026-12-25
+- [New Year's Eve Live DJ Set | Tech House & Minimal into 2027 | Dino Ringov](https://www.youtube.com/watch?v=zweDh3lKtqo) · 2026-12-25
+- [Christmas Eve, late-night minimal](https://www.youtube.com/watch?v=zGYoKK4ULuY) · 2026-12-24
 - [Rate this drop 1 to 10](https://www.youtube.com/watch?v=RT4BZ_mOZGw) · 2026-12-23
 - [Tuesday before Christmas. Wait for the drop](https://www.youtube.com/watch?v=7_ZCccPx2bo) · 2026-12-22
-- [Late night at home. Press play](https://www.youtube.com/watch?v=IXQt0idzit0) · 2026-12-21
-- [Me playing my own mix](https://www.youtube.com/watch?v=ZqJfUXVhUGw) · 2026-12-21
-- [Start the week loud. Press play](https://www.youtube.com/watch?v=61PJ8pKpYcQ) · 2026-12-21
-- [Sunday after-party. Stay with me](https://www.youtube.com/watch?v=Cpu3FiY3Qjk) · 2026-12-20
 <!-- LATEST:END -->
 
 <sub>The list above updates itself daily from the YouTube feed.</sub>
