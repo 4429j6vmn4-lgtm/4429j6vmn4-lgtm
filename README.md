@@ -8,6 +8,7 @@ Minimal, tech house and deep house. Full DJ mixes and new Shorts every week on Y
 [![Website](https://img.shields.io/badge/ringovinc.com-192f50?logo=googlechrome&logoColor=white)](https://ringovinc.com/)
 
 ### Full mixes
+- [Best of 2026](https://www.youtube.com/watch?v=rI9jkrjBT8A) 🆕
 - [Codify](https://www.youtube.com/watch?v=dx-_Jcbs2T8)
 - [My Love](https://www.youtube.com/watch?v=9ndvdxiYTFc)
 - [Lunar Dance](https://www.youtube.com/watch?v=78yGaSgAwok)
